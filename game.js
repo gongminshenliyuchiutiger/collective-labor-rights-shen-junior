@@ -638,7 +638,7 @@ function doGenerateCertificate(userName) {
 
     // 下載圖片
     const link = document.createElement('a');
-    link.download = `國中個體勞權證書_${userName}.png`;
+    link.download = `國中集體勞權證書_${userName}.png`;
     link.href = canvas.toDataURL('image/png');
     link.click();
     playSound('success');
